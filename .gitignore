@@ -1,0 +1,8 @@
+_build/
+report/
+*.zip
+.DS_Store
+.claude/
+# private notes: the household spec and design doc stay local
+trmnl-decluttering-rule-spec.md
+docs/
