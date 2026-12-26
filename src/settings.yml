@@ -1,0 +1,50 @@
+---
+name: Minimalist Rules
+description: A minimalist rule in EN, FR or NL
+strategy: polling
+polling_url: https://cdn.jsdelivr.net/gh/tngvndrm/trmnl-minimalist-rules@main/decluttering_rules.json
+polling_verb: get
+polling_headers: ''
+static_data: ''
+refresh_interval: 15
+framework_version: latest
+no_screen_padding: 'no'
+dark_mode: 'no'
+custom_fields:
+  - keyname: rotation
+    field_type: select
+    name: New rule every
+    options:
+      - Hour: hourly
+      - Day: daily
+      - Week: weekly
+      - Month: monthly
+    default: daily
+  - keyname: language
+    field_type: select
+    name: Language
+    options:
+      - English: en
+      - Français: fr
+      - Nederlands: nl
+    default: nl
+  - keyname: second_language
+    field_type: select
+    name: Second language
+    description: Shown together with the first one. The quarter-screen layout shows the first language only.
+    options:
+      - None: none
+      - English: en
+      - Français: fr
+      - Nederlands: nl
+    default: fr
+  - keyname: illustration
+    field_type: boolean
+    name: Show illustration
+    default: true
+  - keyname: about
+    field_type: author_bio
+    name: About this plugin
+    category: life
+    description: Fifty short rules for owning less, shown one at a time in English, French or Dutch.
+    github_url: https://github.com/tngvndrm/trmnl-minimalist-rules

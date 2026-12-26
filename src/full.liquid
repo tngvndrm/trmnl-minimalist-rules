@@ -1,0 +1,19 @@
+{% if main %}
+<div class="layout layout--row portrait:layout--col layout--center gap--xlarge">
+  {% if glyph %}<div class="no-shrink {% if second %}w--44 h--44{% else %}w--56 h--56{% endif %}">{{ drawing }}</div>{% endif %}
+  <div class="flex flex--col flex--left gap--medium stretch-x">
+    <div class="flex flex--col flex--left gap--xsmall">
+      <span class="value">{{ main.title }}</span>
+      <span class="title title--large">{{ main.text }}</span>
+    </div>
+    {% if second %}
+    <div class="divider"></div>
+    <div class="flex flex--col flex--left gap--xsmall">
+      <span class="value">{{ second.title }}</span>
+      <span class="title title--large">{{ second.text }}</span>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% else %}{{ no_rule }}{% endif %}
+{{ title_bar }}

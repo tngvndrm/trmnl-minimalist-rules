@@ -1,0 +1,49 @@
+{% capture drawing %}
+{% if glyph %}
+<svg viewBox="0 0 100 100" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{% case glyph %}
+{% when "swap" %}<path d="M20 48v38h60V48M36 10v46M25 45l11 11 11-11M64 56V10M53 21l11-11 11 11"/>
+{% when "question" %}<circle cx="50" cy="50" r="40"/><path d="M37 39c0-18 27-18 27 0 0 12-14 12-14 24"/><circle cx="50" cy="74" r="2" fill="currentColor"/>
+{% when "calendar" %}<path d="M14 22h72v66H14zM14 40h72M32 12v18M68 12v18M36 64l10 11 20-22"/>
+{% when "heart" %}<path d="M50 84C-4 50 20 14 50 34c30-20 54 16 0 50z"/>
+{% when "gem" %}<path d="M28 18h44l18 24-40 44L10 42zM10 42h80M28 18l8 24 14 44 14-44 8-24M36 42l14-24 14 24"/>
+{% when "home" %}<path d="M8 50l42-36 42 36M20 41v45h60V41M42 86V62h16v24"/>
+{% when "box" %}<path d="M20 44v42h60V44M20 44L6 28M80 44l14-16M20 44h60M50 32V8M40 18L50 8l10 10"/>
+{% when "books" %}<path d="M14 18h16v68H14zM30 28h16v58H30zM52 32l15-5 19 54-15 5zM8 86h84M14 32h16M30 42h16"/>
+{% when "feather" %}<path d="M14 88l34-36M26 75c-8-36 24-62 62-65 0 40-26 72-62 65zM38 63h24M50 50h26"/>
+{% when "clock" %}<circle cx="50" cy="50" r="40"/><path d="M50 24v26l18 12"/>
+{% when "drawer" %}<path d="M18 10h64v80H18zM18 34h64M18 66h64M44 22h12M44 78h12M8 42h84v18H8zM44 51h12"/>
+{% when "plant" %}<path d="M32 62h36l-5 28H37zM50 62V26M50 46c-22 2-28-12-28-24 18 0 28 8 28 24zM50 36c0-16 10-26 28-26 0 16-8 26-28 26"/>
+{% when "table" %}<path d="M6 40h88v9H6zM18 49v39M82 49v39"/>
+{% when "coins" %}<ellipse cx="50" cy="26" rx="32" ry="12"/><path d="M18 26v16c0 16 64 16 64 0V26M18 42v16c0 16 64 16 64 0V42M18 58v16c0 16 64 16 64 0V58"/>
+{% when "scissors" %}<circle cx="26" cy="76" r="13"/><circle cx="74" cy="76" r="13"/><path d="M33 65L70 10M67 65L30 10"/>
+{% when "toy" %}<path d="M10 74V46h42V24h32v50zM60 34h16v14H60zM20 46V28h14v18"/><circle cx="26" cy="78" r="10" fill="white"/><circle cx="68" cy="78" r="10" fill="white"/>
+{% when "list" %}<path d="M20 14h60v76H20zM38 8h24v12H38zM30 39l5 5 8-10M30 61l5 5 8-10M52 41h18M52 63h18M32 80h38"/>
+{% when "gift" %}<path d="M16 46h68v42H16zM10 30h80v16H10zM50 30v58M50 30C22 30 26 4 40 10c8 4 10 20 10 20s2-16 10-20c14-6 18 20-10 20"/>
+{% when "paper" %}<path d="M24 8h36l18 18v66H24zM60 8v18h18M36 42h30M36 72h30M8 57h84"/>
+{% when "phone" %}<path d="M28 8h44v84H28zM28 22h44M28 76h44M40 49l8 8 14-16M46 84h8"/>
+{% when "share" %}<circle cx="26" cy="26" r="12"/><circle cx="74" cy="26" r="12"/><path d="M8 66c0-32 36-32 36 0M56 66c0-32 36-32 36 0M30 82h40M38 74l-8 8 8 8M62 74l8 8-8 8"/>
+{% when "hanger" %}<path d="M40 24c0-16 22-14 20-1-1 8-10 7-10 17M50 40L8 68c-5 4-3 10 3 10h78c6 0 8-6 3-10z"/>
+{% when "broom" %}<path d="M82 8L50 50M38 42l24 18M38 42C30 56 20 62 8 66l36 26c10-10 14-20 18-32M22 76l10-10M33 84l10-12"/>
+{% when "photo" %}<path d="M16 10h68v80H16zM26 20h48v46H26zM26 58l14-16 12 12 8-8 14 14"/><circle cx="60" cy="32" r="4"/>
+{% when "mountain" %}<path d="M4 84l34-54 22 34 12-16 24 36zM28 46l10 6 9-7"/><circle cx="76" cy="22" r="9"/>
+{% when "jar" %}<path d="M30 10h40v12H30zM32 22c0 8-10 8-10 18v42c0 5 3 8 8 8h40c5 0 8-3 8-8V40c0-10-10-10-10-18M22 58h16M46 58h8M62 58h16"/><path d="M34 74h32"/>
+{% when "shelf" %}<path d="M12 8v84M88 8v84M12 36h76M12 80h76M24 36V16h10v20M34 36V20h10v16"/>
+{% when "eye" %}<path d="M6 50c22-36 66-36 88 0-22 36-66 36-88 0z"/><circle cx="50" cy="50" r="14"/><circle cx="50" cy="50" r="4" fill="currentColor"/>
+{% when "repeat" %}<path d="M84 44A35 35 0 0 0 20 32M20 14v18h18M16 56a35 35 0 0 0 64 12M80 86V68H62"/>
+{% when "mail" %}<path d="M8 22h84v56H8zM8 22l42 34 42-34M8 78l30-32M92 78L62 46"/>
+{% when "sun" %}<circle cx="50" cy="50" r="18"/><path d="M50 8v12M50 80v12M8 50h12M80 50h12M20 20l9 9M71 71l9 9M80 20l-9 9M29 71l-9 9"/>
+{% when "target" %}<circle cx="46" cy="54" r="38"/><circle cx="46" cy="54" r="20"/><path d="M46 54l42-42M74 26V12M74 26h14"/>
+{% endcase %}
+</svg>
+{% endif %}
+{% endcapture %}
+{% capture title_bar %}
+<div class="title_bar">
+  <span class="title">{{ header | default: "Minimalist rules" }}</span>
+  <span class="instance">{{ counter }}</span>
+</div>
+{% endcapture %}
+{% capture no_rule %}
+<div class="layout layout--col layout--center"><span class="title text--center">No rule yet / Pas encore de règle / Nog geen regel</span></div>
+{% endcapture %}

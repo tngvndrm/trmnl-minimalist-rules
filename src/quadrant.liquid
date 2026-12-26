@@ -1,0 +1,10 @@
+{% if main %}
+<div class="layout layout--row portrait:layout--col layout--center gap--medium">
+  {% if glyph %}<div class="no-shrink w--20 h--20">{{ drawing }}</div>{% endif %}
+  <div class="flex flex--col flex--left gap--xsmall stretch-x portrait:w--full">
+    <span class="title">{{ main.title }}</span>
+    <span class="title title--small">{{ main.text }}</span>
+  </div>
+</div>
+{% else %}{{ no_rule }}{% endif %}
+{{ title_bar }}

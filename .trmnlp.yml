@@ -1,0 +1,10 @@
+---
+watch:
+  - .trmnlp.yml
+  - src
+time_zone: Europe/Brussels
+custom_fields:
+  rotation: daily
+  language: nl
+  second_language: fr
+  illustration: true
